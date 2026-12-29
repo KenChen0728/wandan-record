@@ -69,6 +69,7 @@ main{padding-block:24px 48px}
 .ind{display:grid;grid-template-columns:4.6em minmax(0,1fr) 5.2em 7.5em;gap:8px;align-items:center;padding:6px 10px;border:1px solid var(--edge);border-top:0}
 .ind.h{border-top:1px solid var(--edge);font-weight:700;font-size:15px}.ind button{min-height:44px;padding:4px;width:100%}
 .bar{position:sticky;bottom:0;background:var(--bg);border-top:1.5px solid var(--edge);padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));margin-top:28px;z-index:3}
+.bar button+button{margin-left:12px}
 /* 週計畫 */
 .wk{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.mo[aria-pressed=true],.wk button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .week{display:grid;grid-template-columns:7em repeat(5,minmax(0,1fr));grid-auto-flow:column;border:1px solid var(--edge);background:var(--panel)}
@@ -134,11 +135,11 @@ ol{padding-left:1.4em}ol li{margin:8px 0}
 .dom{grid-template-columns:minmax(0,1fr)}.dom>h3{border-right:0;border-bottom:1px solid var(--edge);padding:8px 12px}
 .act{grid-template-columns:3.6em minmax(0,1fr) auto}.act .x{grid-column:2/-1;justify-self:end;margin-top:-4px}
 .ind{grid-template-columns:3.4em minmax(0,1fr) 3.4em 4.6em;font-size:15px;padding-inline:6px;gap:6px}.tabs button{font-size:15px}
-.pick{grid-template-columns:repeat(2,minmax(0,1fr))}dialog{width:100%;max-width:none;margin:auto 0 0;border-radius:14px 14px 0 0}.bar .sub{width:100%}#who .lab{order:-2;flex:1}#who #w-h{order:-1}#who .sp{width:100%;flex:none;order:-1;height:0;margin-top:-8px}#who button{padding-inline:9px;font-size:15px}.seg button{font-size:15px}}
+.pick{grid-template-columns:repeat(2,minmax(0,1fr))}dialog{width:100%;max-width:none;margin:auto 0 0;border-radius:14px 14px 0 0}.bar .sub{width:100%}.bar button{flex:1}#who .lab{order:-2;flex:1}#who #w-h{order:-1}#who .sp{width:100%;flex:none;order:-1;height:0;margin-top:-8px}#who button{padding-inline:9px;font-size:15px}.seg button{font-size:15px}}
 </style>
 <div id="pv" class="g" hidden></div><div id="who" class="g"><div class="row"><span class="sub lab">假資料樣本，換身分看看：</span><button id="w-t" data-a="who:t">林老師</button><button id="w-t2" data-a="who:t2">陳老師</button><button id="w-a" data-a="who:a">行政</button><button id="w-d" data-a="who:d">主任</button><span class="sp"></span><button id="w-h" data-a="help">怎麼試</button></div></div>
 <div id="hd" class="g"></div>
 <main class="g" id="app"></main>
-<footer class="g"><div id="ft0">測試版 2026.12.29.22　重新整理會回到一開始的樣子，打的內容和選的檔案不會存，也不會傳出去。有問題請截圖給主任。© 2026</div></footer>
+<footer class="g"><div id="ft0">測試版 2026.12.29.23　重新整理會回到一開始的樣子，打的內容和選的檔案不會存，也不會傳出去。有問題請截圖給主任。© 2026</div></footer>
 <div id="prt"></div><dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
-<script type="module" src="app.js?v=2026.12.29.22"></script></body></html>
+<script type="module" src="app.js?v=2026.12.29.23"></script></body></html>
