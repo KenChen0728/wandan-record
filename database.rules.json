@@ -65,8 +65,8 @@
    ".read": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
    ".write": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
    "$k": {
-    ".read": "auth != null && root.child('access/' + auth.uid + '/r').val() === root.child('idx/' + $k).val()",
-    ".write": "auth != null && root.child('access/' + auth.uid + '/r').val() === newData.parent().parent().child('idx/' + $k).val()",
+    ".read": "auth != null && root.child('access/' + auth.uid).exists() && root.child('access/' + auth.uid + '/r').val() === root.child('idx/' + $k).val()",
+    ".write": "auth != null && root.child('access/' + auth.uid).exists() && root.child('access/' + auth.uid + '/r').val() === newData.parent().parent().child('idx/' + $k).val()",
     "$p": {
      ".validate": "newData.isString() && newData.val().length < 900000 && newData.val().beginsWith('data:image/')"
     }
