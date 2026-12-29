@@ -98,8 +98,8 @@ dialog.full{width:min(1100px,100vw);max-width:none;max-height:100dvh}dialog.full
 .snap table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:8px}.snap th,.snap td{border:1px solid var(--edge);padding:4px;vertical-align:top;overflow-wrap:anywhere}.snap th{background:var(--head);text-align:center;vertical-align:middle}.snap th small{display:block;font-weight:400;font-size:13px}.snap .wide th:first-child{width:6em}
 .snap td div{padding:5px 6px;border-radius:4px;font-size:15px;line-height:1.35}.snap td div+div{margin-top:4px}.snap td b,.snap td strong,.snap td span{display:block}.snap td span{font-size:13px}.snap .lv{color:var(--sub);text-align:center;padding:8px 0}.snap .tall2{display:none}
 @media(max-width:760px) and (orientation:portrait){.snap .wide{display:none}.snap .tall2{display:table}.snap .tall2 th:first-child{width:3.4em}.snap th{font-size:15px;padding:3px}.snap th small{font-size:12px}.snap td{padding:2px}.snap td div{padding:3px 4px;font-size:13px}.snap td span{font-size:12px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}dialog.full{margin:0;height:100dvh;border-radius:0}.snap h2{font-size:19px}.snap .sub{font-size:13px}}
-#prt{display:none}#prt .paper{width:210mm;max-width:none;margin:0}#prt .paper>div{padding:10mm 11mm}
-@media print{@page{size:A4;margin:0}html,body{background:#fff!important}body>*:not(#prt){display:none!important}#prt{display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact}#prt section{break-before:page}#prt section:first-child{break-before:auto}#prt.bw section{break-before:page}#prt.bw{filter:grayscale(1)}#prt .blank{height:100mm;break-before:page}#prt .paper{width:210mm;max-width:none;margin:0;break-after:page;overflow:visible}#prt section .paper:last-child{break-after:auto}#prt .paper>div{padding:10mm 11mm}#prt tr{break-inside:avoid}#prt .chg{color:#111!important}}
+#prt{display:none}#prt .paper{width:210mm;max-width:none;margin:0}#prt .paper>div{padding:10mm 11mm}#prt .paper.pg>div{padding:4.2cqw 4.8cqw}
+@media print{@page{size:A4;margin:0}html,body{background:#fff!important}body>*:not(#prt){display:none!important}#prt{display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact}#prt section{break-before:page}#prt section:first-child{break-before:auto}#prt.bw section{break-before:page}#prt.bw{filter:grayscale(1)}#prt .blank{height:100mm;break-before:page}#prt .paper{width:210mm;max-width:none;margin:0;break-after:page;overflow:visible}#prt section .paper:last-child{break-after:auto}#prt .paper>div{padding:10mm 11mm}#prt .paper.pg>div{padding:4.2cqw 4.8cqw}#prt tr{break-inside:avoid}#prt .chg{color:#111!important}}
 .week button.t{display:block;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;background:var(--head);text-align:center;font-weight:700;padding:6px 4px;line-height:1.35}.week button.t small{display:block;font-weight:400}.week button.t u{font-size:13px;font-weight:400}.week .fr,.snap .fr{font-size:15px;line-height:1.35;padding:6px;white-space:pre-line}
 /* 預覽老師的畫面 */
 #pv{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg);padding-top:env(safe-area-inset-top,0px)}#pv>div{display:flex;gap:12px;align-items:center;height:60px}#pv p{flex:1;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#pv small{display:block;font-size:14px}#pv button{flex:none;min-height:44px}body.pv .tabs{top:calc(60px + env(safe-area-inset-top,0px))}
@@ -118,6 +118,12 @@ dialog.full{width:min(1100px,100vw);max-width:none;max-height:100dvh}dialog.full
 .paper .c{text-align:center}.paper .hh{background:#f7caac;font-weight:700;text-align:center}
 .paper td,.paper th{color:#111}.paper .d1{background:#fbe4d5}.paper .d2{background:#fff2cc}.paper .d3{background:#e2efd9}.paper .d4{background:#deeaf6}.paper .d5{background:#bdd6ee}
 .paper .lvr{padding:.1em;height:1.6em}.paper .tall{height:34cqw;vertical-align:top}.paper .photo{height:20cqw;text-align:center;background:#f3efe9}
+/* 家長版三頁：每頁剛好一張 A4，字級和間距由 fit() 照內容多寡決定 */
+.paper.pg>div{--fs:1.85cqw;--lh:1.45;--pad:.45em;--gap:.5em;--ph:38cqw;box-sizing:border-box;min-height:140cqw;padding:4.2cqw 4.8cqw;font-size:var(--fs);line-height:var(--lh);display:flex;flex-direction:column}
+.pg h4,.pg p.inf{flex:none;line-height:1.4}.pg p.inf{font-size:1.85cqw;margin:.5em 0 .7em}.pg table{flex:1 1 auto}.pg td,.pg th{padding:var(--pad) .5em}.pg tr.fx{height:1px}
+.pg .tx{text-indent:2em}.pg .tx .ed{display:block}.pg td.sm{height:auto;padding:1em 1.4em;vertical-align:middle}.sum p{text-align:left;font-weight:400;margin:var(--gap) 0 0;text-indent:2em;white-space:normal}.sum p:first-child{margin-top:0}.sum p.dh{font-weight:700;text-indent:0;margin-top:calc(var(--gap)*2)}.sum p.sh{text-indent:0}.sum p.dh:first-child{margin-top:0}.sum p.dh+p{margin-top:calc(var(--gap)*.4)}
+.pg .ed.sum{display:block;min-height:30cqw;border:0;text-indent:0}
+.pg td.photo{height:calc(var(--ph) + .6em)}.pg .photo img{height:var(--ph)}.pg td.cap{height:2.6em}.pg td.fb{height:26cqw;vertical-align:bottom}
 dialog{border:0;padding:0;background:var(--panel);color:var(--ink);border-radius:14px;width:min(620px,calc(100vw - 32px));max-height:90dvh;overflow:auto}
 dialog::backdrop{background:rgb(0 0 0/.5)}
 dialog .b{padding:20px 22px}
@@ -140,6 +146,6 @@ ol{padding-left:1.4em}ol li{margin:8px 0}
 <div id="pv" class="g" hidden></div><div id="who" class="g"><div class="row"><span class="sub lab">假資料樣本，換身分看看：</span><button id="w-t" data-a="who:t">林老師</button><button id="w-t2" data-a="who:t2">陳老師</button><button id="w-a" data-a="who:a">行政</button><button id="w-d" data-a="who:d">主任</button><span class="sp"></span><button id="w-h" data-a="help">怎麼試</button></div></div>
 <div id="hd" class="g"></div>
 <main class="g" id="app"></main>
-<footer class="g"><div id="ft0">測試版 2026.12.29.25　重新整理會回到一開始的樣子，打的內容和選的檔案不會存，也不會傳出去。有問題請截圖給主任。© 2026</div></footer>
+<footer class="g"><div id="ft0">測試版 2026.12.29.26　重新整理會回到一開始的樣子，打的內容和選的檔案不會存，也不會傳出去。有問題請截圖給主任。© 2026</div></footer>
 <div id="prt"></div><dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
-<script type="module" src="app.js?v=2026.12.29.25"></script></body></html>
+<script type="module" src="app.js?v=2026.12.29.26"></script></body></html>
