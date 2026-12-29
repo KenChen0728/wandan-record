@@ -1,0 +1,76 @@
+{
+ "rules": {
+  ".read": false,
+  ".write": false,
+  "conf": {
+   ".read": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com') || (auth != null && root.child('access/' + auth.uid).exists())",
+   ".write": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')"
+  },
+  "access": {
+   ".read": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   ".write": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   "$u": {
+    ".read": "auth != null && auth.uid === $u",
+    ".validate": "newData.child('r').val().matches(/^[0-4]$/)"
+   }
+  },
+  "req": {
+   ".read": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   ".write": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   "$u": {
+    ".write": "auth != null && auth.uid === $u && auth.token.email_verified === true && !root.child('access/' + auth.uid).exists()",
+    ".validate": "newData.child('email').val() === auth.token.email.toLowerCase() && newData.child('name').isString() && newData.child('name').val().length <= 40 && newData.child('at').isNumber()",
+    "email": {},
+    "name": {},
+    "at": {},
+    "$x": {
+     ".validate": false
+    }
+   }
+  },
+  "idx": {
+   ".read": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   ".write": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   "$k": {
+    ".write": "auth != null && !data.exists() && root.child('access/' + auth.uid + '/r').val() === newData.val()"
+   }
+  },
+  "cls": {
+   ".read": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   ".write": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   "$t": {
+    ".read": "(auth != null && root.child('access/' + auth.uid + '/r').val() === $t)",
+    "$k": {
+     "meta": {
+      ".write": "(auth != null && root.child('access/' + auth.uid + '/r').val() === $t)"
+     },
+     "m": {
+      "$ym": {
+       ".write": "(auth != null && root.child('access/' + auth.uid + '/r').val() === $t) && !(data.child('s').val() === 'admin' || data.child('s').val() === 'dir' || data.child('s').val() === 'done') && (newData.child('s').val() !== 'dir' && newData.child('s').val() !== 'done')",
+       "rq": {
+        ".write": "(auth != null && root.child('access/' + auth.uid + '/r').val() === $t)"
+       },
+       "rqno": {
+        ".write": "(auth != null && root.child('access/' + auth.uid + '/r').val() === $t)"
+       },
+       "seen": {
+        ".write": "(auth != null && root.child('access/' + auth.uid + '/r').val() === $t)"
+       }
+      }
+     }
+    }
+   }
+  },
+  "pic": {
+   ".read": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   ".write": "(auth != null && auth.token.email_verified === true && auth.token.email === 'wandanpublichome@gmail.com')",
+   "$k": {
+    ".read": "auth != null && root.child('access/' + auth.uid + '/r').val() === root.child('idx/' + $k).val()",
+    ".write": "auth != null && root.child('access/' + auth.uid + '/r').val() === newData.parent().parent().child('idx/' + $k).val()",
+    "$p": {
+     ".validate": "newData.isString() && newData.val().length < 900000 && newData.val().beginsWith('data:image/')"
+    }
+   }
+  }
+ }
+}
