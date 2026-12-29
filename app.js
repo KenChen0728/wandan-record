@@ -1,4 +1,4 @@
-await import('./cloud.js?v=2026.12.29.20');
+await import('./cloud.js?v=2026.12.29.21');
 
 {
 const IND=[["0-6",[[1,"I-1-1","俯臥時可抬起頭及頸部"],[1,"I-1-2","能雙手碰在一起"],[1,"I-1-3","能抓握放在手心的物品"],[1,"I-1-4","能試圖伸手拿眼前物品"],[1,"I-1-5","能伸展肢體"],[1,"Ⅱ-1-1","俯臥時能以手臂撐起胸部"],[1,"Ⅱ-1-2","能自己翻身"],[1,"Ⅱ-1-3","能在協助下坐穩"],[1,"Ⅱ-1-4","能伸手拉或耙抓物品"],[1,"Ⅱ-1-5","能搖晃手中的物品"],[1,"Ⅱ-1-6","能抬腿碰觸物品"],[1,"Ⅱ-1-7","能匍匐移動"],[2,"I-2-1","能發出社會性微笑"],[2,"I-2-2","會回應成人的逗弄"],[2,"I-2-3","會使用如吸拇指或吃奶嘴的方式安撫自己"],[2,"Ⅱ-2-1","會玩自己的手腳"],[2,"Ⅱ-2-2","對鏡中的自己感興趣"],[2,"Ⅱ-2-3","能表現愉悅的情緒"],[2,"Ⅱ-2-4","對與人互動表現正向反應"],[2,"Ⅱ-2-5","會用簡單方式吸引成人注意"],[3,"I-3-1","會朝發出聲音的方向轉頭"],[3,"I-3-2","能注視照顧者的口型變化"],[3,"I-3-3","會發出聲音自娛"],[3,"I-3-4","會回應成人的聲音"],[3,"Ⅱ-3-1","會嘗試發出不同的聲音"],[3,"Ⅱ-3-2","能發出聲音回應成人的話語"],[3,"Ⅱ-3-3","對熟悉的童謠或音樂有反應"],[3,"Ⅱ-3-4","會注視說話的人"],[4,"I-4-1","眼睛能追隨物品移動"],[4,"I-4-2","對光線及聲量的變化有反應"],[4,"I-4-3","能對不同觸感有反應"],[4,"I-4-4","模仿成人的臉部表情"],[4,"I-4-5","會探索自己雙手"],[4,"Ⅱ-4-1","會重複進行有目的性的行為（例如重複搖手搖鈴）"],[4,"Ⅱ-4-2","能用眼睛搜尋聲音的來源"],[4,"Ⅱ-4-3","能模仿簡單的動作"],[4,"Ⅱ-4-4","會用嘴巴探索物品"],[4,"Ⅱ-4-5","會注視顏色或圖案鮮明的圖片/玩具"],[5,"I-5-1","能吸吮奶嘴"],[5,"Ⅱ-5-1","會伸手幫忙拿奶瓶"],[5,"Ⅱ-5-2","能接受用湯匙餵食"]]],["7-12",[[1,"Ⅲ-1-1","能自己坐穩"],[1,"Ⅲ-1-2","會撐起身體向前爬行"],[1,"Ⅲ-1-3","能在協助下站立與行走"],[1,"Ⅲ-1-4","能獨立站立幾秒"],[1,"Ⅲ-1-5","能將物品由一手換到另一手"],[1,"Ⅲ-1-6","能用拇指配合其他手指鉗握物品"],[1,"Ⅲ-1-7","能以雙手拍手"],[2,"Ⅲ-2-1","會揮手表示再見"],[2,"Ⅲ-2-2","能和成人玩簡單重複遊戲（如躲貓貓）"],[2,"Ⅲ-2-3","能簡單表達自我需求及情緒"],[2,"Ⅲ-2-4","能區辨照顧者的語氣及情緒"],[2,"Ⅲ-2-5","能與照顧者建立情感依附（如主動伸手要抱）"],[2,"Ⅲ-2-6","練習處理陌生人焦慮（例如有陌生人來訪時）"],[3,"Ⅲ-3-1","能模仿大人的簡單話語（如ㄅㄚㄅㄚ）"],[3,"Ⅲ-3-2","在牙牙學語中出現聲量、高低和節奏的變化"],[3,"Ⅲ-3-3","會以肢體動作進行溝通（如以手指物或搖頭、點頭）"],[3,"Ⅲ-3-4","會與人輪流對話"],[3,"Ⅲ-3-5","能理解簡單語彙的意思（如ㄋㄟㄋㄟ）"],[4,"Ⅲ-4-1","會分辨熟悉家人與陌生人"],[4,"Ⅲ-4-2","會尋找完全被藏著的物品（保留概念）"],[4,"Ⅲ-4-3","能預期事件的發生（如奶瓶出現知道要喝奶了）"],[4,"Ⅲ-4-4","呼叫他的名字時會有反應"],[4,"Ⅲ-4-5","能設法接近想要的事物"],[4,"Ⅲ-4-6","能操作簡單玩具"],[5,"Ⅲ-5-1","能自己拿住奶瓶進食"],[5,"Ⅲ-5-2","能吞嚥糊狀副食品"],[5,"Ⅲ-5-3","能自己拿食物吃"],[5,"Ⅲ-5-4","能拉下頭上的帽子"],[5,"Ⅲ-5-5","會表示要吃東西"]]],["13-18",[[1,"Ⅳ-1-1","能獨立穩定行走"],[1,"Ⅳ-1-2","能保持平衡撿拾地上物品"],[1,"Ⅳ-1-3","會拿或拖拉物品行走"],[1,"Ⅳ-1-4","能將玩具放入或倒出容器"],[1,"Ⅳ-1-5","能翻硬紙板書"],[1,"Ⅳ-1-6","能丟擲玩具"],[1,"Ⅳ-1-7","能以兩指(拇指、食指)撿拾物品"],[2,"Ⅳ-2-1","能與別的孩子坐在一起玩"],[2,"Ⅳ-2-2","能在提示下做基本社交動作（如謝謝、拜拜）"],[2,"Ⅳ-2-3","會對喜愛玩偶表現出疼愛或照顧的行為"],[2,"Ⅳ-2-4","會對熟悉成人表達好感（如擁抱親吻）"],[2,"Ⅳ-2-5","會用行為或語言表達自主性（如搖頭表示不要）"],[2,"Ⅳ-2-6","練習處理分離焦慮"],[3,"Ⅳ-3-1","能講至少十個單字"],[3,"Ⅳ-3-2","能結合二個字出現電報式的話語（如狗狗汪汪）"],[3,"Ⅳ-3-3","能用語言表達想要的東西"],[3,"Ⅳ-3-4","能理解簡單日常生活用語"],[3,"Ⅳ-3-5","能指認或說出熟悉物品/動物的名稱"],[3,"Ⅳ-3-6","能回答簡單問題"],[4,"Ⅳ-4-1","能遵從簡單的指令"],[4,"Ⅳ-4-2","能指認常見物品與簡單身體部位"],[4,"Ⅳ-4-3","能配對簡單形狀"],[4,"Ⅳ-4-4","能了解常見物品的用途"],[4,"Ⅳ-4-5","能以新的方式探索物品的特性"],[4,"Ⅳ-4-6","能尋找出指定物品"],[5,"Ⅳ-5-1","能用學習杯喝水"],[5,"Ⅳ-5-2","能用吸管喝水"],[5,"Ⅳ-5-3","練習用湯匙/叉子"],[5,"Ⅳ-5-4","會表示尿濕了或已排便"],[5,"Ⅳ-5-5","練習洗手的技巧"],[5,"Ⅳ-5-6","能粗略以毛巾擦嘴"],[5,"Ⅳ-5-7","練習咀嚼半固態食物"]]],["19-24",[[1,"Ⅴ-1-1","能獨立地走上樓梯"],[1,"Ⅴ-1-2","能奔跑"],[1,"Ⅴ-1-3","能原地跳起"],[1,"Ⅴ-1-4","能踢球"],[1,"Ⅴ-1-5","能堆疊數個小積木"],[1,"Ⅴ-1-6","能拿筆塗鴉"],[1,"Ⅴ-1-7","能一頁一頁地翻書"],[2,"Ⅴ-2-1","能在照片中或鏡子中認出自己"],[2,"Ⅴ-2-2","能參與團體性的活動"],[2,"Ⅴ-2-3","能辨識並說出他人不同的情緒"],[2,"Ⅴ-2-4","會以自己的名字稱呼自己"],[2,"Ⅴ-2-5","會用動作去安慰他人"],[2,"Ⅴ-2-6","會說出親友、同伴的名字或稱呼"],[2,"Ⅴ-2-7","能認識自己、朋友或家庭成員的照片"],[2,"Ⅴ-2-8","會與玩偶對話"],[3,"Ⅴ-3-1","可說出20個以上的字彙"],[3,"Ⅴ-3-2","能以短句與他人對話"],[3,"Ⅴ-3-3","能說出簡單的身體部位名稱"],[3,"Ⅴ-3-4","能自己閱讀圖畫書"],[3,"Ⅴ-3-5","聽到喜歡的音樂或歌謠會跟著手舞足蹈或哼唱"],[3,"Ⅴ-3-6","練習說疑問句（如問：爸爸呢？）"],[4,"Ⅴ-4-1","能分辨冷熱、軟硬、乾濕等"],[4,"Ⅴ-4-2","會假裝餵洋娃娃吃東西"],[4,"Ⅴ-4-3","能依形狀或顏色分類"],[4,"Ⅴ-4-4","能分辨大小"],[4,"Ⅴ-4-5","能拼簡單拼圖"],[4,"Ⅴ-4-6","對塗顏色活動感興趣"],[5,"Ⅴ-5-1","能用湯匙進食"],[5,"Ⅴ-5-2","能咀嚼固體食物"],[5,"Ⅴ-5-3","能自己脫褲子及鞋子"],[5,"Ⅴ-5-4","能在協助下練習穿衣服"],[5,"Ⅴ-5-5","能在協助下練習刷牙"],[5,"Ⅴ-5-6","能幫忙收拾玩具及物品"],[5,"Ⅴ-5-7","能練習做簡單家事（如擦桌子、收碗）"],[5,"Ⅴ-5-8","能練習如廁及表達需求"]]],["25",[[1,"Ⅵ-1-1","會手心朝下丟球或東西"],[1,"Ⅵ-1-2","用整個腳掌跑步並可避開障礙物"],[1,"Ⅵ-1-3","能不須扶東西，自己蹲下或彎腰後站起來"],[1,"Ⅵ-1-4","可以扶牆壁、欄杆上樓梯"],[1,"Ⅵ-1-5","可倒退走10公尺"],[1,"Ⅵ-1-6","不扶物，單腳站1秒以上"],[1,"Ⅶ-1-1","可以雙腳一起跳，需跳高離開地面"],[1,"Ⅶ-1-2","雙腳較遠距離跳躍，向前翻跟斗"],[1,"Ⅶ-1-3","單腳可跳躍2次以上"],[1,"Ⅵ-1-7","模仿畫橫線"],[1,"Ⅵ-1-8","可依樣用三塊積木排直線"],[1,"Ⅵ-1-9","會開小瓶蓋(寶特瓶大小，大人可以協助先旋開一點點)"],[1,"Ⅵ-1-10","可一頁一頁翻薄書"],[1,"Ⅶ-1-4","會疊高六個到八個積木"],[1,"Ⅶ-1-5","會用打蛋器幫忙打蛋"],[1,"Ⅶ-1-6","會玩黏土，並自己為作品命名"],[2,"Ⅵ-2-1","會去幫助別人或保護較小的孩子"],[2,"Ⅵ-2-2","會與其他孩子合作，做一件事或一個東西"],[2,"Ⅶ-2-3","對幼小的會保護，對錯的會告狀"],[2,"Ⅶ-2-4","自己玩玩具時，叫名字會有「抬頭」、「轉頭看」或「回到大人身邊」的反應"],[3,"Ⅵ-3-1","懂得簡單的數量(多、少)，所有權(誰的)、地點(裡面、上面)的觀念"],[3,"Ⅵ-3-2","稍微有一點「過去」的觀念"],[3,"Ⅵ-3-3","會問「誰、在哪裡、做什麼」的問題"],[3,"Ⅵ-3-4","了解「上、下、裡面、旁邊」的位置觀念"],[3,"Ⅵ-3-5","知道在什麼場合通常都做什麼事"],[3,"Ⅶ-3-1","大多時候可以用兩個有關聯的詞，變成句子，表達意思(如媽媽-抱抱)"],[3,"Ⅶ-3-2","能用句子表達意思，如：媽媽(老師)，我要喝水"],[3,"Ⅶ-3-3","會問「這是什麼？」"],[3,"Ⅶ-3-4","會用「這個、那個」等冠詞"],[3,"Ⅶ-3-5","能回答誰在哪裡、做什麼等問題"],[4,"Ⅵ-4-1","能正確的指出身體部位或五官(至少6個地方)"],[4,"Ⅵ-4-2","知道上下、裡面、旁邊的位置概念"],[4,"Ⅵ-4-3","能正確說出圖片或圖畫書中，日常生活中常見物品的名稱，至少四樣(例:杯子、鞋子、車子、飛機…等)"],[4,"Ⅶ-4-1","知道現在、明天，還有昨天、從前有些許概念(例如:知道「明天」不是指「現在」)"],[4,"Ⅶ-4-2","知道一些規則和是非觀念"],[5,"Ⅵ-5-1","在幫忙下會用肥皂洗手並擦乾"],[5,"Ⅵ-5-2","能用湯匙吃喝東西"],[5,"Ⅶ-5-1","會拉下褲子，準備大、小便"],[5,"Ⅶ-5-2","會自己穿脫沒有鞋帶的鞋子"],[5,"Ⅶ-5-3","會打開糖果紙"],[5,"Ⅶ-5-4","白天可控制大、小便"]]]];
@@ -157,7 +157,7 @@ const child=()=>{const c=kid();head(E(c.n),`${age(c.b)}個月　${Y}年${M}月�
 const mine=()=>V.who==='a'?'admin':'dir';
 const rqB=c=>`<div class="msg w" style="margin:0 0 12px"><b>${T[c.t]}申請退回${E(c.n)}的紀錄</b>${V.p==='home'?`　${ST[c.s][0]}`:''}${c.pr?'，已經印過，改完要重印':''}<br>${E(c.rq)}<div class="row" style="margin-top:8px"><button data-a="rqn:${c.id}">先不退</button><button class="p" data-a="rqy:${c.id}">退回給老師</button></div></div>`;
 const reqs=()=>K.filter(c=>c.t>=0&&c.rq).map(rqB).join('');
-const homeR=()=>{const jn=LIVE?joinB():'',q=K.filter(c=>c.s===mine()),d=V.who==='d';
+const homeR=()=>{const jn=LIVE?joinB():'<div class="row" style="margin-bottom:12px"><button data-a="pvs">看老師的畫面</button></div>',q=K.filter(c=>c.s===mine()),d=V.who==='d';
  head('萬丹公托適性紀錄',`${d?'主任':'行政'}審核　${Y}年${M}月　${K.filter(c=>c.t>=0).length} 位幼兒，${K.filter(c=>c.s==='done').length} 位已通過`);
  return `${jn}${curB()}${reqs()}<div class="two"><section><h2>${q.length?`有 ${q.length} 份等你${d?'做最後確認':'先看'}`:'目前沒有等你看的'}</h2>${q.map(c=>`<button class="q" data-a="open:${c.id}"><b>${E(c.n)}</b><span class="sub">${T[c.t]}　${age(c.b)}個月</span><span class="sp"></span>打開 ›</button>`).join('')||`<p class="sub" style="margin-top:8px">${d?'行政看過的會出現在這裡。':'老師送出後會出現在這裡。'}</p>`}</section>
  <section>${K.some(c=>c.t>=0&&c.s==='done')?`<h2>可以列印的</h2><p style="margin-top:8px">已通過 ${K.filter(c=>c.t>=0&&c.s==='done').length} 份，還沒印 ${K.filter(c=>c.t>=0&&c.s==='done'&&!c.pr).length} 份</p><button data-a="print" style="margin:8px 0 20px">選要印的</button>`:''}<h2>還沒交的老師</h2><p style="margin-top:8px">${T.map((t,i)=>[t,K.filter(c=>c.t===i&&(c.s==='draft'||c.s==='back')).length]).filter(x=>x[1]).map(x=>`<span style="display:block">${x[0]}：還有 ${x[1]} 位</span>`).join('')||'大家都交了'}</p><h2 style="margin-top:20px">要交總表的幼兒</h2><p style="margin-top:8px">${K.filter(c=>c.t>=0&&need(c)).map(c=>`<span style="display:block">${E(c.n)}（${T[c.t]}）：${need(c)}</span>`).join('')||'這個月沒有'}</p>${d?`<h2 style="margin-top:20px">升班、畢業</h2>${K.filter(c=>c.t>=0&&c.ask).map(c=>`<div class="msg n">${E(c.n)}：${c.ask.to==='g'?'畢業':`${T[c.t]} → ${T[c.ask.to]}`}<br>${c.given?`資料到齊了<div style="margin-top:8px"><button class="p" data-a="mgo:${c.id}">${c.ask.to==='g'?'完成畢業':`轉給${T[c.ask.to]}`}</button></div>`:`等${T[c.t]}交總表${c.ask.to==='g'?'':`和${nx()}月計畫表`}`}</div>`).join('')}<button data-a="moveopen" style="margin-top:12px">安排升班或畢業</button>`:''}</section></div>
@@ -169,10 +169,11 @@ const printP=()=>{const D0=K.filter(c=>c.t>=0&&c.s==='done'),sel=D0.filter(c=>V.
  <section><h2>月計畫表</h2><p><b>黑白</b></p><p class="sub">一位老師一份，四位小孩都通過才能印。</p><div class="pks" style="max-height:none;margin-top:10px">${T.map((n,i)=>{const w=K.filter(c=>c.t===i&&c.s!=='done').length;return `<label><input type="checkbox" id="pt${i}" data-c="pt:${i}" ${V.pt.includes(i)&&!w?'checked':''} ${w?'disabled':''}><span><b>${n}</b>${w?`還有 ${w} 位沒通過`:pdT(i)?'印過了':'可以印'}</span></label>`}).join('')}</div><button class="p" data-a="prn:w" style="margin-top:12px" ${ts.length?'':'disabled'}>列印 ${ts.length} 份</button></section></div>`};
 const review=()=>`<div class="row" style="margin-bottom:14px"><button data-a="kidf:${kid().id}">改名字或生日</button></div>`+review0();
 const review0=()=>{const c=kid(),can=c.s===mine();head(E(c.n),`${T[c.t]}　${age(c.b)}個月　${st(c)}`,'全部進度');
- if((c.s==='draft'||c.s==='back')&&!c.given)return `<h2>老師還在${c.s==='back'?'修改':'填'}，還看不到內容</h2><p class="sub" style="margin-top:8px">老師按「送出審核」後，內容才會交到這裡。</p>${c.t>=0&&!LIVE?`<button data-a="peek:${c.id}" style="margin-top:16px">樣本專用：換成老師的畫面看</button>`:''}${c.s==='back'?`<p class="msg">${E(c.msg)}</p>`:''}`;
+ if((c.s==='draft'||c.s==='back')&&!c.given)return `<h2>老師還在${c.s==='back'?'修改':'填'}，還看不到內容</h2><p class="sub" style="margin-top:8px">老師按「送出審核」後，內容才會交到這裡。</p>${c.t>=0?`<button data-a="peek:${c.id}" style="margin-top:16px">看老師的畫面</button>`:''}${c.s==='back'?`<p class="msg">${E(c.msg)}</p>`:''}`;
  const m=miss(c);return `${c.rq?rqB(c):''}${m.length?`<div class="msg w" style="margin:0 0 16px"><b>系統幫你看到：</b>${m.map(x=>`<br>${E(x)}`).join('')}</div>`:''}${can?`<div class="msg n row" style="margin:0 0 16px"><span style="flex:1 1 260px">點表單上的字，就能直接改那一格。點日期、指標或 ○△ 也可以換。</span><button data-a="chgs" id="chgb" ${chgN(c)?'':'hidden'}>改了 ${chgN(c)} 個地方</button></div>`:chgN(c)?`<p style="margin-bottom:16px"><button data-a="chgs">看改了哪 ${chgN(c)} 個地方</button></p>`:''}${paper(c)}${can?`<div class="bar row"><span class="sub sp">${V.who==='a'?'看過沒問題，就交給主任。':'行政已經看過，由你最後確認。'}</span><button data-a="ret">退回修改</button><button class="p" data-a="pass">${V.who==='a'?'交給主任':'確認通過'}</button></div>`:''}`};
-const render=top=>{document.body.dataset.r=V.who;if(LIVE){liveBar();if(!ready())return;picsOf(V.p==='kid'?[kid()]:[])}else['t','t2','a','d'].forEach(w=>$('#w-'+w).setAttribute('aria-pressed',(V.who==='t'&&V.me?'t2':V.who)===w));const f=document.activeElement?.dataset?.a;
+const render=top=>{pvBar();document.body.dataset.r=V.who;if(LIVE){liveBar();if(!ready())return;picsOf(V.p==='kid'?[kid()]:[])}else['t','t2','a','d'].forEach(w=>$('#w-'+w).setAttribute('aria-pressed',(V.who==='t'&&V.me?'t2':V.who)===w));const f=document.activeElement?.dataset?.a;
  $('#app').innerHTML=`<div>${V.p==='print'?printP():V.p==='log'?log():V.p==='week'?week():V.p==='home'?(V.who==='t'?homeT():homeR()):V.who==='t'?child():review()}</div>`;
+ if(PV)document.querySelectorAll('#sum,#app input[type=text]').forEach(e=>e.readOnly=true);
  if(top)scrollTo(0,0);else if(f)[...document.querySelectorAll('#app [data-a]')].find(b=>b.dataset.a===f)?.focus({preventScroll:true})};
 
 /* 視窗 */
@@ -318,7 +319,7 @@ const dsave=next=>{if(K[F.ids[0]].leave[F.day])return toast('這天請假，不�
  close();render();const msg=full?'存好了。點滴分享已經有六張，這張照片沒有排進去':`${ids.length} 位都存好了`+(later.length?`，${later.join('、')}還要補表現`:'');
  if(next){const x=K.find(x=>x.t===V.me&&!lock(x)&&!x.leave[day]&&!ids.includes(x.id)&&!x.acts.some(a=>a.day===day&&a.s));if(!x)return toast(msg+'。沒有下一位了');go.daily(x.id,day)}toast(msg)};
 /* ---- 雲端版：登入、同步、照片、老師名單。樣本裡這一段不會動 ---- */
-let ME=null,CONF={},REQ={},ACC={},SNAP=null,BASE={},stale=false,busy=0,conn=false,failed='',saveT=0;
+let PV=null,ME=null,CONF={},REQ={},ACC={},SNAP=null,BASE={},stale=false,busy=0,conn=false,failed='',saveT=0;
 const UP=new Set(),WAIT=new Set();
 const ready=()=>ME&&ME.role&&SNAP;
 const flat=(o,p='',r={})=>{for(const k in o){const v=o[k];if(v===null||v===undefined||v===''||v===false)continue;if(typeof v==='object')flat(v,p?p+'/'+k:k,r);else r[p?p+'/'+k:k]=v}return r};
@@ -330,7 +331,7 @@ const picIds=c=>new Set(Object.values(c.m).flatMap(m=>[...m.ph,...m.acts].map(p=
 const cp=c=>`cls/${pathT(c)}/${c.key}/`;
 const all=()=>K.filter(c=>c.own&&(c.t>=-1||c.t===-7));
 // 只送有改到的格子，兩台裝置各改各的不會互相蓋掉
-const save=()=>{clearTimeout(saveT);saveT=0;if(!ready())return;const up={};
+const save=()=>{clearTimeout(saveT);saveT=0;if(PV||!ready())return;const up={};
  for(const c of all()){if(!c.key){c.key='k'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);c.pt=pathT(c)}const now=pack(c),old=BASE[c.key],mv=old&&old.t!==pathT(c);
   if(mv){up[`cls/${old.t}/${c.key}`]=null;c.pt=pathT(c)}if(!old||mv)up['idx/'+c.key]=pathT(c);
   const was=old&&!mv?old.v:{};for(const k in now)if(now[k]!==was[k])up[cp(c)+k]=now[k];for(const k in was)if(!(k in now))up[cp(c)+k]=null;
@@ -338,7 +339,7 @@ const save=()=>{clearTimeout(saveT);saveT=0;if(!ready())return;const up={};
   BASE[c.key]={t:pathT(c),v:now,ids}}
  if(Object.keys(up).length)push(up)};
 // 上層要整個刪掉時，不能和底下的格子寫在同一次
-const push=async(up,no)=>{let good=true;busy++;keep(up);liveBar();try{await CLOUD.update(up);failed=''}catch(x){good=false;failed=/denied/i.test(String(x))?no||'這一筆沒有存進去：可能已經送出審核，或帳號沒有權限。':'這一筆沒有存進去，請再試一次。';UP.clear();stale=true;toast(failed)}busy--;if(!busy){drop();flush()}liveBar();return good};
+const push=async(up,no)=>{if(PV)return false;let good=true;busy++;keep(up);liveBar();try{await CLOUD.update(up);failed=''}catch(x){good=false;failed=/denied/i.test(String(x))?no||'這一筆沒有存進去：可能已經送出審核，或帳號沒有權限。':'這一筆沒有存進去，請再試一次。';UP.clear();stale=true;toast(failed)}busy--;if(!busy){drop();flush()}liveBar();return good};
 const LK='wandan-pending';let PEND={};
 const keep=up=>{Object.assign(PEND,up);try{localStorage.setItem(LK,JSON.stringify({uid:ME.uid,up:PEND}))}catch{}};
 const drop=()=>{PEND={};try{localStorage.removeItem(LK)}catch{}};
@@ -353,14 +354,14 @@ const load0=()=>{setT();const seen=new Set();for(const [t,ks] of Object.entries(
  K.forEach(c=>{if(c.key&&!seen.has(c.key)&&BASE[c.key]){c.t=-9;c.own=false;delete BASE[c.key]}});
  if(V.p==='kid'&&!(kid()?.t>=-1)){V.p='home'}if(V.p==='kid'&&V.who==='t'&&kid().t!==V.me)V.p='home';render()};
 const picsOf=cs=>{if(!LIVE)return;cs.forEach(c=>picIds(c).forEach(id=>{const k=c.key+id;if(!c.key||IMG[id]||WAIT.has(k))return;WAIT.add(k);CLOUD.get(`pic/${c.key}/${id}`).then(v=>{if(v){IMG[id]=v;const m=new Image();m.onload=()=>DIM[id]=[m.width,m.height];m.src=v;document.querySelectorAll('.photo,.pic').forEach(()=>0);if(!typing())render();else if(dlg.open&&!F&&$('.final'))go.prn(go.lastP)}}).catch(()=>WAIT.delete(k))}))};
-const liveBar=()=>{const t=ME?.role&&ME.role!=='r';$('#who').innerHTML=!ME?'':`<div class="row"><b class="lab">${t?E(T[V.me]):ME.role?'公托帳號':''}</b>${ME.role==='r'?`<button data-a="who:a" aria-pressed="${V.who==='a'}">行政</button><button data-a="who:d" aria-pressed="${V.who==='d'}">主任</button>`:''}<span class="sub" role="status" ${ME.role?'':'hidden'}>${failed||(!conn?(busy||saveT?'沒有網路，還沒存上去':'沒有網路'):busy||saveT?'存檔中':'✓ 都存到雲端了')}</span><span class="sp"></span><button data-a="help">怎麼用</button><button data-a="bye">登出</button></div>`};
+const liveBar=()=>{pvBar();const t=ME?.role&&(PV||ME.role!=='r');$('#who').innerHTML=!ME?'':`<div class="row"><b class="lab">${t?E(T[V.me]):ME.role?'公托帳號':''}</b>${ME.role==='r'&&!PV?`<button data-a="who:a" aria-pressed="${V.who==='a'}">行政</button><button data-a="who:d" aria-pressed="${V.who==='d'}">主任</button>`:''}<span class="sub" role="status" ${ME.role?'':'hidden'}>${failed||(!conn?(busy||saveT?'沒有網路，還沒存上去':'沒有網路'):busy||saveT?'存檔中':'✓ 都存到雲端了')}</span><span class="sp"></span><button data-a="help">怎麼用</button><button data-a="bye">登出</button></div>`};
 // 老師的位子：前五位固定，第六位以後是主任加的（T 中間可以有空號）
 const cls=i=>CONF.T?.['c'+i]||'',rn=i=>`老師${+i+1}`;
 const setT=()=>{T=[0,1,2,3,4].map(i=>CONF.T?.['n'+i]||rn(i));for(const k in CONF.T||{}){const m=k.match(/^n(\d+)$/);if(m&&+m[1]>4)T[+m[1]]=CONF.T[k]}for(const t of [ME?.role,...Object.keys(SNAP||{})])if(/^\d+$/.test(t||'')&&!T[t])T[t]=rn(t)};
 const hasAcc=i=>Object.values(ACC).some(a=>a.r===String(i)),kidsAt=i=>K.filter(c=>c.t===i).length;
 const freeT=i=>!hasAcc(i)&&!K.some(c=>c.t===i||(c.t===-7&&+c.pt===i)||c.ask?.to===i);
 const nextT=()=>{let i=5;while(T[i]||!freeT(i))i++;return i};
-const joinB=()=>`${Object.entries(REQ).filter(([u])=>!ACC[u]).map(([u,q])=>`<div class="msg w" style="margin:0 0 12px"><b>有人想加入</b><br>${E(q.name)}　${E(q.email)}<div class="row" style="margin-top:8px"><button data-a="jno:${u}">不是我們的老師</button><button class="p" data-a="jyes:${u}">設成老師</button></div></div>`).join('')}<div class="row" style="margin-bottom:12px"><button data-a="tlist">老師名單</button><button data-a="ros">貼上名單</button>${K.some(c=>c.t===-7)?'<button data-a="gone">移除的小孩</button>':''}</div>`;
+const joinB=()=>`${Object.entries(REQ).filter(([u])=>!ACC[u]).map(([u,q])=>`<div class="msg w" style="margin:0 0 12px"><b>有人想加入</b><br>${E(q.name)}　${E(q.email)}<div class="row" style="margin-top:8px"><button data-a="jno:${u}">不是我們的老師</button><button class="p" data-a="jyes:${u}">設成老師</button></div></div>`).join('')}<div class="row" style="margin-bottom:12px"><button data-a="tlist">老師名單</button><button data-a="ros">貼上名單</button>${K.some(c=>c.t===-7)?'<button data-a="gone">移除的小孩</button>':''}<button data-a="pvs">看老師的畫面</button></div>`;
 const gate=(t,b)=>{document.body.dataset.r='t';head('萬丹公托適性紀錄',t);$('#app').innerHTML=`<div>${b}</div>`};
 const inApp=/Line\/|FBAN|FBAV|Instagram/i.test(navigator.userAgent);
 const showGate=()=>{liveBar();if(!ME)return gate('請先登入',inApp?`<p class="msg w">LINE 裡面不能用 Google 登入。請點右上角的選單，選「用預設瀏覽器開啟」，再登入。</p>`:`<button class="p big" data-a="hi">用 Google 帳號登入</button><p class="sub" style="margin-top:12px">老師用自己的 Google 帳號，手機和電腦登入同一個，資料就會一樣。行政和主任用公托的帳號。</p>`);
@@ -412,11 +413,11 @@ const lgo={
  jno:u=>push({['req/'+u]:null}),jout:u=>{ask('取消這個帳號的權限？','<p>這個帳號之後看不到任何資料。小孩的紀錄都還在，可以再設給別的帳號。</p>','取消權限','joutok:'+u,1)},joutok:u=>{push({['access/'+u]:null});close();toast('已取消')}
 };
 const liveStart=()=>{
- $('#ft0').textContent='雲端測試版 2026.12.29.20　有問題請截圖給主任。© 2026';showGate();let off1=[];
+ $('#ft0').textContent='雲端測試版 2026.12.29.21　有問題請截圖給主任。© 2026';showGate();let off1=[];
  const day0=new Date().toDateString();document.addEventListener('visibilitychange',()=>{if(document.hidden)save();else if(new Date().toDateString()!==day0&&!dlg.open&&!busy)location.reload()});addEventListener('pagehide',()=>save());addEventListener('beforeunload',e=>{save();if(busy&&!conn)e.preventDefault()});
  for(const t of ['click','change','input'])document.addEventListener(t,()=>ready()&&touch());document.addEventListener('focusout',()=>setTimeout(()=>{if(ready())touch()},0));dlg.addEventListener('close',()=>touch());
  CLOUD.connected(v=>{conn=v;if(ME)liveBar()});
- CLOUD.auth(u=>{off1.forEach(f=>f());off1=[];ME=u?{...u,role:undefined}:null;SNAP=null;if(!u)return showGate();
+ CLOUD.auth(u=>{PV=null;off1.forEach(f=>f());off1=[];ME=u?{...u,role:undefined}:null;SNAP=null;if(!u)return showGate();
   const go1=role=>{if(ME.role===role)return;ME.role=role;SNAP=null;if(!role){showGate();CLOUD.update({['req/'+u.uid]:{email:u.email,name:(u.name||u.email).slice(0,40),at:Date.now()}}).catch(()=>{});return}
    showGate();const names=v=>{CONF=v||{};setT();if(ready()&&!typing())render()};names();off1.push(CLOUD.watch('conf',names));
    try{const p=JSON.parse(localStorage.getItem(LK)||'null');if(p?.uid===u.uid)push(p.up);else if(p)localStorage.removeItem(LK)}catch{}
@@ -424,9 +425,19 @@ const liveStart=()=>{
    off1.push(CLOUD.watch(role==='r'?'cls':'cls/'+role,v=>{const first=!SNAP;SNAP=role==='r'?(v||{}):{[role]:v||{}};stale=true;if(first)load0(stale=false);else setTimeout(flush,0)},()=>{SNAP=null;gate('讀不到資料','<p class="msg w">讀取失敗，請確認網路後重新整理。</p>')}))};
   if(CLOUD.isBoss(u))go1('r');else off1.push(CLOUD.watch('access/'+u.uid,a=>go1(a?.r||null)));showGate()})};
 
+/* ---- 行政、主任預覽老師的畫面：看到的和老師一樣，但是什麼都不存 ---- */
+// PV 有值就是預覽中：save、push 都不送出；離開時整份換回雲端（樣本是換回進來前）的資料
+const PVX=new Set('fsave fdelok gsave sendok rqok rqx leave pic picx ev kidok kidxok give advok unadv paste ppok ppdel docok impok wok bye'.split(' '));
+const PVI='#sum,#app input[type=text],#app label.up,#app label.swap',pvNo=a=>toast(a==='bye'?'先回自己的畫面，再登出':'這是預覽，不會真的改到老師的資料');
+const pvBar=()=>{const o=$('#pv');o.hidden=!PV;document.body.classList.toggle('pv',!!PV);if(!LIVE)$('#who').hidden=!!PV;const h=PV?`<div><p><b>正在看${E(T[V.me])}的畫面</b><small>只能看，不會存</small></p><button data-a="pvx">回${PV.v.who==='a'?'行政':'主任'}畫面</button></div>`:'';if(o.innerHTML!==h)o.innerHTML=h};
+const pgo={
+ pvs:()=>show(`<h2>看哪一位老師的畫面</h2><p class="sub">看到的和老師一樣，可以點進去看，不會改到老師的資料。</p><div class="pick" style="margin-top:12px">${T.map((n,i)=>`<button data-a="pvt:${i}">${E(n)}<small>${cls(i)?E(cls(i))+'，':''}${kidsAt(i)?kidsAt(i)+' 位小孩':'還沒有小孩'}</small></button>`).join('')}</div>`,'<button data-a="close">取消</button>'),
+ pvt:i=>{if(PV)return;save();const v={...V},y=scrollY;if(dlg.open)close();PV={v,y,k:LIVE?null:JSON.stringify(K)};Object.assign(V,{who:'t',me:+i,p:'home',tab:'plan',tr:null,pk:[],lk:-1});setM(V.cur);render(1)},
+ pvx:()=>{if(!PV)return;const {v,y,k}=PV;clearTimeout(saveT);saveT=0;if(dlg.open)dlg.close();dirty=false;F=null;V=v;setM(V.cur);if(k)K=JSON.parse(k).map(wrap);PV=null;if(LIVE){stale=false;load0()}else render();scrollTo(0,y)}
+};
 const go={...lgo,
- who:w=>{setM(V.cur);V.me=w==='t2'?1:0;V.who=w==='t2'?'t':w;V.p='home';V.tab='plan';V.tr=null;render(1)},home:()=>{setM(V.cur);V.p='home';V.tr=null;render(1)},help:()=>show(HELP,'<button class="p" data-a="close">知道了</button>'),
- open:i=>{V.pk=[];V.id=+i;V.p='kid';V.tab='plan';V.tr=null;render(1)},tab:t=>{V.tab=t;render()},big:()=>{V.big=!V.big;render()},close,
+ who:w=>{setM(V.cur);V.me=w==='t2'?1:0;V.who=w==='t2'?'t':w;V.p='home';V.tab='plan';V.tr=null;render(1)},home:()=>{setM(V.cur);V.p='home';V.tr=null;render(1)},help:()=>show(LIVE?HELPL:HELP,'<button class="p" data-a="close">知道了</button>'),
+ open:i=>{V.pk=[];V.id=+i;V.p='kid';V.tab='plan';V.tr=null;render(1)},...pgo,tab:t=>{V.tab=t;render()},big:()=>{V.big=!V.big;render()},close,
  week:()=>{setM(V.cur);V.p='week';V.w=MO?0:Math.max(0,WK.findLastIndex(w=>w[0][0]<=TODAY));V.wp=false;render(1)},wk:i=>{V.w=+i;V.wp=false;render()},wp:()=>{V.wp=!V.wp;render()},wact:(id,i,d)=>{V.id=+id;const c=kid();if(lock(c))return toast('已經送出，審核期間先鎖住');go.act(i);F.plan=true;F.day=+d;F.also=[];actForm()},
  leave:d=>{const l=kid().leave;l[d]=l[d]==='事'?'病':l[d]==='病'?undefined:'事';if(!l[d])delete l[d];render()},
  pic:i=>{const p=kid().ph[i];if(LIVE&&p.on)return ask('拿掉這張照片？','<p>表單上的這張照片和說明會一起拿掉。</p>','拿掉','picx:'+i);p.on=!p.on;p.img=null;if(!p.on)p.cap='';render()},picx:i=>{const c=kid(),p=c.ph[i];c.acts.forEach(a=>{if(a.id===p.src){a.pic=false;a.img=null}});c.ph[i]={on:false,cap:''};close();render();toast('拿掉了')},ev:k=>{const e=kid().ev;e[k]=e[k]==='○'?'△':e[k]==='△'?'':'○';render()},
@@ -452,7 +463,7 @@ const go={...lgo,
  rqn:i=>{const c=K[i],w=V.who==='a'?'行政':'主任';c.rq=null;c.rqno=`${w}看過申請，這次先不退回。`;render();toast('已告訴老師先不退回')},
  ret:()=>{F={r:''};show(`<h2>退回給${T[kid().t]}</h2><label class="f">要改哪裡<textarea id="rr" data-i="rr" placeholder="寫清楚一點，老師會在首頁看到"></textarea></label>`,`<button data-a="close">取消</button><button class="p" data-a="retok">退回修改</button>`)},
  retok:()=>{if(!F.r.trim())return toast('請寫要改哪裡');const c=kid();c.s='back';c.rq=null;c.pr=false;K.forEach(x=>{if(x.t===c.t)x.prw=false});c.msg=(V.who==='a'?'行政：':'主任：')+F.r.trim();close();V.p='home';render(1);toast('已退回，老師改好會重新送來')},
- news:i=>{const c=K[i];c.seen=JSON.stringify(c.chg);go.open(i);go.tab('pre')},ract:id=>{const c=kid();go.act(c.acts.findIndex(a=>a.id===id))},rev:k=>{const c=kid(),v=c.ev[k]||'';track(c,'ev:'+k,v==='○'?'△':v==='△'?'':'○');render()},
+ news:i=>{const c=K[i];if(!PV)c.seen=JSON.stringify(c.chg);go.open(i);go.tab('pre')},ract:id=>{const c=kid();go.act(c.acts.findIndex(a=>a.id===id))},rev:k=>{const c=kid(),v=c.ev[k]||'';track(c,'ev:'+k,v==='○'?'△':v==='△'?'':'○');render()},
  chgs:()=>{const c=kid(),L=Object.entries(c.chg);if(!L.length){if(dlg.open)close();return}const w=(v,k)=>v===''||v==null?'（空白）':k.endsWith(':day')?`${M}/${v}`:E(v);show(`<h2>改了 ${L.length} 個地方</h2>${L.map(([k,h])=>{const f=fld(c,k);return f?`<div class="each"><b>${f.n}</b><span class="sub">　${h.who}改的</span><p><s>${w(h.from,k)}</s></p><p>${w(f.g(),k)}</p>${canEd(c)?`<button data-a="unchg:${k}">改回原本的</button>`:''}</div>`:''}).join('')}`,'<button class="p" data-a="close">好</button>')},
  unchg:(...k)=>{const c=kid(),key=k.join(':');fld(c,key).p(c.chg[key].from);delete c.chg[key];render();go.chgs()},
  print:()=>{V.p='print';V.ps=K.filter(c=>c.t>=0&&c.s==='done'&&!c.pr).map(c=>c.id);V.pt=T.map((_,i)=>i).filter(i=>okT(i)&&!pdT(i));render(1)},
@@ -476,7 +487,7 @@ const go={...lgo,
  next:()=>{go.week();go.mo(1)},cur:n=>{V.cur=+n;setM(V.cur);V.ps=[];V.pt=[];render()},mo:n=>{setM(+n);if(+n<=0)V.cur=+n;V.w=+n<0?0:1;V.wp=false;render()},totopen:i=>{go.open(i);go.tab('tot')},
  dm:d=>{const x=withT(kid()).filter(a=>dom(a)===+d).map(a=>a.id);if(!x.length)return toast('這個領域還沒有內容');V.pk=x.every(i=>V.pk.includes(i))?V.pk.filter(i=>!x.includes(i)):[...new Set([...V.pk,...x])];render()},
  paste:()=>{const c=kid(),t=aiText(c);if(!t)return toast('先勾要放進去的活動');c.sum=(c.sum.trim()?c.sum.trim()+'\n\n':'')+t;V.pk=[];render();toast('貼好了，可以再修改');$('#sum').scrollIntoView({block:'center'})},
- goto:(i,t,m)=>{V.cur=+m;setM(V.cur);close();go.open(i);go.tab(t)},gowk:()=>{close();go.week()},peek:i=>{const c=K[i];V.who='t';V.me=c.t;go.open(i)},
+ goto:(i,t,m)=>{V.cur=+m;setM(V.cur);close();go.open(i);go.tab(t)},gowk:()=>{close();go.week()},peek:i=>{const t=K[i].t,n=V.cur;go.pvt(t);go.cur(n);go.open(i)},
  imp:()=>{setM(V.cur);if(!slots().length)return toast('這個月的紀錄都送出了');F={};go.ok0=[];impStart()},
  impdemo:()=>{const l=K.filter(c=>c.t===V.me&&!lock(c));if(!l.length)return toast('這個月的紀錄都送出了');const c=l[0];V.id=c.id;F={rows:IMP.map(([day,cat,t])=>({day,on:true,...readAi(cat,t.replaceAll('阿安',c.nick||c.n))}))};impForm()},
  impskip:()=>go.impnext(F.q||[]),
@@ -506,7 +517,9 @@ const go={...lgo,
  dday:d=>{const o=F;load(F.ids[0],+d);['out','pic','cap','img'].forEach(x=>{if(o[x]&&o[x]!==o.src0?.[x])F[x]=o[x]});actForm()},dpl:i=>{pickAct(i==='new'?'new':+i);dirty=true;actForm()},fpic:()=>{F.pic=!F.pic;F.img=null;dirty=true;actForm()},
  copy:async()=>{const t=aiText(kid(),true);if(!t)return toast('先勾要複製的活動');try{await navigator.clipboard.writeText(t);toast('複製好了，貼到你的 AI 就可以')}catch{const a=$('#ait');a.value=t;a.hidden=false;a.select();toast('請長按選取的文字，再按複製')}}
 };
-document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const [a,...r]=b.dataset.a.split(':');go[a](...r)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;const [a,...r]=b.dataset.a.split(':');if(PV&&PVX.has(a))return pvNo(a);go[a](...r)});
+// 預覽時，頁面上直接打字和放照片的地方也擋住（視窗裡可以打，按儲存才擋）
+document.addEventListener('click',e=>{if(PV&&e.target.closest?.(PVI)){if(e.target.type!=='text'&&e.target.type!=='textarea')e.preventDefault();pvNo()}},true);
 // 生日打滿數字就自動加斜線；從中間改字時先不動，離開格子再整理
 const fixBd=el=>{const b=bday(el.value);if(b&&el.value!==b.join('/'))el.value=b.join('/')};
 document.addEventListener('input',e=>{const k=e.target.dataset.i;if(!k)return;if(isBd(k)&&!e.isComposing&&/^\d{7,8}$/.test(e.target.value.normalize('NFKC'))&&e.target.selectionStart===e.target.value.length)fixBd(e.target);const v=e.target.value;if(k==='sum')kid().sum=v;else if(k.startsWith('per:')){const [,id,f]=k.split(':');F.per[id][f]=v;F.per[id].t=1;dirty=true}else if(k.startsWith('tl:')){const [,j,f]=k.split(':');F.tl[j][f]=v;dirty=true}else if(k.startsWith('mp:')){const [,j,f]=k.split(':');F.map[j][f]=v;dirty=true}else if(k.startsWith('cap'))kid().ph[k.split(':')[1]].cap=v;else{dirty=true;if(k==='bd'&&$('#kage'))$('#kage').textContent=ageT(v);F[{fa:'a',fn:'note',rr:'r',nick:'nick',nm:'nm',bd:'bd',ct:'ct',ftx:'ft',rq:'q',fl:'long',fo:'out',fc:'cap',ros:'ros'}[k]]=v}

@@ -5,6 +5,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" media="print" onload="this.media='all'">
 <style>
+#pv[hidden],#who[hidden]{display:none}
 /* 老師：活動相簿的豆沙色。行政：奶茶色。主任：經費記帳系統的深藍配淺藍 */
 :root{color-scheme:light dark;--dir:light-dark(#5F5480,#C9BEE4);--dirs:light-dark(#E6E2EE,#3D3B55);--adm:light-dark(#3F6853,#A9CFB8);--adms:light-dark(#E2ECE5,#2E473D);--d1:light-dark(#fbe4d5,#4d3225);--d2:light-dark(#fff2cc,#4a3f1c);--d3:light-dark(#e2efd9,#2d4026);--d4:light-dark(#deeaf6,#26384a);--d5:light-dark(#bdd6ee,#1f4260);--ok:var(--gov);--warn:light-dark(#7A5620,#EBB27C);--bg:light-dark(#F5EAE5,#2A2122);--panel:light-dark(#FEF9F6,#372C2D);--ink:light-dark(#3D3132,#F1E6E3);--sub:light-dark(#685451,#C6B3B0);--line:light-dark(#DFCAC2,#584748);--edge:light-dark(#8A746F,#A48F8D);--head:light-dark(#EBD1CA,#553F41);--main:light-dark(#85505A,#DDB0B2);--onmain:light-dark(#FFF,#2B1C1E);--btn:light-dark(#FEF9F6,#433536);--btni:var(--ink);--gov:light-dark(#85505A,#DDB0B2);--red:light-dark(#A93226,#F0958A)}
 body[data-r=a]{--bg:light-dark(#F3EBDF,#272320);--panel:light-dark(#FDF9F2,#332E2A);--ink:light-dark(#38322E,#EFE8DE);--sub:light-dark(#62564B,#C0B5A7);--line:light-dark(#DACCB9,#50483F);--edge:light-dark(#857868,#9C9082);--head:light-dark(#E6D2B8,#54483B);--main:light-dark(#76583D,#E3C9A6);--onmain:light-dark(#FFF,#2A2119);--btn:light-dark(#FDF9F2,#453D35);--btni:var(--ink);--gov:light-dark(#76583D,#E3C9A6)}
@@ -99,6 +100,8 @@ dialog.full{width:min(1100px,100vw);max-width:none;max-height:100dvh}dialog.full
 #prt{display:none}#prt .paper{width:210mm;max-width:none;margin:0}#prt .paper>div{padding:10mm 11mm}
 @media print{@page{size:A4;margin:0}html,body{background:#fff!important}body>*:not(#prt){display:none!important}#prt{display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact}#prt section{break-before:page}#prt section:first-child{break-before:auto}#prt.bw section{break-before:page}#prt.bw{filter:grayscale(1)}#prt .blank{height:100mm;break-before:page}#prt .paper{width:210mm;max-width:none;margin:0;break-after:page;overflow:visible}#prt section .paper:last-child{break-after:auto}#prt .paper>div{padding:10mm 11mm}#prt tr{break-inside:avoid}#prt .chg{color:#111!important}}
 .week button.t{display:block;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;background:var(--head);text-align:center;font-weight:700;padding:6px 4px;line-height:1.35}.week button.t small{display:block;font-weight:400}.week button.t u{font-size:13px;font-weight:400}.week .fr,.snap .fr{font-size:15px;line-height:1.35;padding:6px;white-space:pre-line}
+/* 預覽老師的畫面 */
+#pv{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg);padding-top:env(safe-area-inset-top,0px)}#pv>div{display:flex;gap:12px;align-items:center;height:60px}#pv p{flex:1;line-height:1.3;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#pv small{display:block;font-size:14px}#pv button{flex:none;min-height:44px}body.pv .tabs{top:calc(60px + env(safe-area-inset-top,0px))}
 /* 審核 */
 .tch{display:grid;grid-template-columns:8em repeat(4,minmax(0,1fr));border-top:1px solid var(--line);align-items:stretch}
 .tch>b{padding:14px 4px}.tch button{border:0;background:none;text-align:left;border-radius:0;border-left:1px solid var(--line);padding:10px 12px;font-weight:500}
@@ -133,9 +136,9 @@ ol{padding-left:1.4em}ol li{margin:8px 0}
 .ind{grid-template-columns:3.4em minmax(0,1fr) 3.4em 4.6em;font-size:15px;padding-inline:6px;gap:6px}.tabs button{font-size:15px}
 .pick{grid-template-columns:repeat(2,minmax(0,1fr))}dialog{width:100%;max-width:none;margin:auto 0 0;border-radius:14px 14px 0 0}.bar .sub{width:100%}#who .lab{order:-2;flex:1}#who #w-h{order:-1}#who .sp{width:100%;flex:none;order:-1;height:0;margin-top:-8px}#who button{padding-inline:9px;font-size:15px}.seg button{font-size:15px}}
 </style>
-<div id="who" class="g"><div class="row"><span class="sub lab">假資料樣本，換身分看看：</span><button id="w-t" data-a="who:t">林老師</button><button id="w-t2" data-a="who:t2">陳老師</button><button id="w-a" data-a="who:a">行政</button><button id="w-d" data-a="who:d">主任</button><span class="sp"></span><button id="w-h" data-a="help">怎麼試</button></div></div>
+<div id="pv" class="g" hidden></div><div id="who" class="g"><div class="row"><span class="sub lab">假資料樣本，換身分看看：</span><button id="w-t" data-a="who:t">林老師</button><button id="w-t2" data-a="who:t2">陳老師</button><button id="w-a" data-a="who:a">行政</button><button id="w-d" data-a="who:d">主任</button><span class="sp"></span><button id="w-h" data-a="help">怎麼試</button></div></div>
 <div id="hd" class="g"></div>
 <main class="g" id="app"></main>
-<footer class="g"><div id="ft0">測試版 2026.12.29.20　重新整理會回到一開始的樣子，打的內容和選的檔案不會存，也不會傳出去。有問題請截圖給主任。© 2026</div></footer>
+<footer class="g"><div id="ft0">測試版 2026.12.29.21　重新整理會回到一開始的樣子，打的內容和選的檔案不會存，也不會傳出去。有問題請截圖給主任。© 2026</div></footer>
 <div id="prt"></div><dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
-<script type="module" src="app.js?v=2026.12.29.20"></script></body></html>
+<script type="module" src="app.js?v=2026.12.29.21"></script></body></html>
