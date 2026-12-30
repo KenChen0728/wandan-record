@@ -3,7 +3,7 @@
 <title>萬丹公托適性紀錄</title></head><body>
 <meta name="claude:search" content="公托老師每天記活動的可點畫面樣本，全部是假資料。每天記一筆活動、結果、愛托付文字和照片，月底自動帶進月計畫表、課程計畫表、總結性評估和適性總表；行政先看、主任再確認，也能試升班交接。又稱填表系統原型、試用版。">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" media="print" onload="this.media='all'">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=LXGW+WenKai+TC:wght@400;700&display=swap" media="print" onload="this.media='all'">
 <style>
 #pv[hidden],#who[hidden]{display:none}
 /* 老師：活動相簿的豆沙色。行政：奶茶色。主任：經費記帳系統的深藍配淺藍 */
@@ -11,7 +11,7 @@
 body[data-r=a]{--bg:light-dark(#F3EBDF,#272320);--panel:light-dark(#FDF9F2,#332E2A);--ink:light-dark(#38322E,#EFE8DE);--sub:light-dark(#62564B,#C0B5A7);--line:light-dark(#DACCB9,#50483F);--edge:light-dark(#857868,#9C9082);--head:light-dark(#E6D2B8,#54483B);--main:light-dark(#76583D,#E3C9A6);--onmain:light-dark(#FFF,#2A2119);--btn:light-dark(#FDF9F2,#453D35);--btni:var(--ink);--gov:light-dark(#76583D,#E3C9A6)}
 body[data-r=d]{--bg:light-dark(#F0EEE8,#17242C);--panel:light-dark(#FFFEFB,#22333D);--ink:light-dark(#22303C,#EEF2F3);--sub:light-dark(#56626D,#ABB9C1);--line:light-dark(#D9D6CD,#3B4E59);--edge:light-dark(#5F83A3,#7F9CAA);--head:light-dark(#DCE7F0,#314B58);--main:light-dark(#1F5080,#FFE58F);--onmain:light-dark(#FFF,#1B262C);--btn:light-dark(#DCE7F0,#34505D);--btni:light-dark(#1F5080,#F2F6F7);--red:light-dark(#8A3B2A,#F2AE9C);--gov:light-dark(#1F5080,#A9CDE6)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-/* 字體：粉圓體（jf open 粉圓，SIL OFL）；表單預覽用標楷體 */
+/* 字體：粉圓體（jf open 粉圓，SIL OFL）；表單預覽和列印一律標楷體，沒有標楷體的手機才用網路楷體（霞鶩文楷 TC，SIL OFL） */
 :root{--sys:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;--f:Huninn,var(--sys);--h:var(--f);--h2:var(--f);--hs:1.1}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip}
@@ -110,7 +110,7 @@ dialog.full{width:min(1100px,100vw);max-width:none;max-height:100dvh}dialog.full
 .q{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin-top:8px;padding:12px 16px}
 /* 紙 */
 .sheet{overflow-x:auto;background:light-dark(#d9d0c8,#100e0c);padding:14px;border-radius:6px}
-.paper{background:#fff;color:#111;container-type:inline-size;width:100%;max-width:820px;margin:0 auto 14px;font-family:"DFKai-SB","BiauKai","標楷體","Kaiti TC",serif}
+.paper{background:#fff;color:#111;container-type:inline-size;width:100%;max-width:820px;margin:0 auto 14px;font-family:"DFKai-SB","標楷體","BiauKaiTC","BiauKai","Kaiti TC","LXGW WenKai TC",serif}
 .big .paper{width:820px;max-width:none}
 .paper>div{font-size:1.85cqw;line-height:1.45;padding:5cqw 5.5cqw}
 .paper h4{white-space:pre-line;font-size:2.6cqw;text-align:center;margin:0}.paper p{text-align:center;font-weight:700;margin:.6em 0}
@@ -119,11 +119,11 @@ dialog.full{width:min(1100px,100vw);max-width:none;max-height:100dvh}dialog.full
 .paper td,.paper th{color:#111}.paper .d1{background:#fbe4d5}.paper .d2{background:#fff2cc}.paper .d3{background:#e2efd9}.paper .d4{background:#deeaf6}.paper .d5{background:#bdd6ee}
 .paper .lvr{padding:.1em;height:1.6em}.paper .tall{height:34cqw;vertical-align:top}.paper .photo{height:20cqw;text-align:center;background:#f3efe9}
 /* 家長版三頁：每頁剛好一張 A4，字級和間距由 fit() 照內容多寡決定 */
-.paper.pg>div{--fs:1.85cqw;--lh:1.45;--pad:.45em;--gap:.5em;--ph:38cqw;box-sizing:border-box;min-height:140cqw;padding:4.2cqw 4.8cqw;font-size:var(--fs);line-height:var(--lh);display:flex;flex-direction:column}
+.paper.pg>div{--fs:1.85cqw;--lh:1.45;--pad:.45em;--gap:.5em;--ph:1;box-sizing:border-box;min-height:140cqw;padding:4.2cqw 4.8cqw;font-size:var(--fs);line-height:var(--lh);display:flex;flex-direction:column}
 .pg h4,.pg p.inf{flex:none;line-height:1.4}.pg p.inf{font-size:1.85cqw;margin:.5em 0 .7em}.pg table{flex:1 1 auto}.pg td,.pg th{padding:var(--pad) .5em}.pg tr.fx{height:1px}
-.pg .tx{text-indent:2em}.pg .tx .ed{display:block}.pg td.sm{height:auto;padding:1em 1.4em;vertical-align:middle}.sum p{text-align:left;font-weight:400;margin:var(--gap) 0 0;text-indent:2em;white-space:normal}.sum p:first-child{margin-top:0}.sum p.dh{font-weight:700;text-indent:0;margin-top:calc(var(--gap)*2)}.sum p.sh{text-indent:0}.sum p.dh:first-child{margin-top:0}.sum p.dh+p{margin-top:calc(var(--gap)*.4)}
+.pg.off{display:none}.pg table+table{margin-top:1.2em}.mz>div{min-height:0!important}.mz table{flex:none!important}.mz .ed.sum{min-height:0!important}.pg .tx{text-indent:2em}.pg .tx .ed{display:block}.pg td.sm{height:auto;padding:1em 1.4em;vertical-align:middle}.sum p{text-align:left;font-weight:400;margin:var(--gap) 0 0;text-indent:2em;white-space:normal}.sum p:first-child{margin-top:0}.sum p.dh{font-weight:700;text-indent:0;margin-top:calc(var(--gap)*2)}.sum p.sh{text-indent:0}.sum p.dh:first-child{margin-top:0}.sum p.dh+p{margin-top:calc(var(--gap)*.4)}
 .pg .ed.sum{display:block;min-height:30cqw;border:0;text-indent:0}
-.pg td.photo{height:calc(var(--ph) + .6em)}.pg .photo img{height:var(--ph)}.pg td.cap{height:2.6em}.pg td.fb{height:26cqw;vertical-align:bottom}
+.pg .box{flex:1 1 auto;display:flex;flex-direction:column;border:1px solid #111}.pg .hh{flex:none;padding:var(--pad) .5em;border-bottom:1px solid #111}.pg .gal{flex:5 1 auto;display:flex;flex-direction:column}.pg .gr{flex:1 1 auto;display:grid;grid-template-rows:1fr auto;border-bottom:1px solid #111}.pg .gr>div+div:not(.photo+.cap){border-left:1px solid #111}.pg .photo{height:auto;padding:.5cqw;display:grid;place-items:center;background:none}.pg .photo img{width:100%}.pg .photo span{display:grid;place-items:center}.pg .cap{border-top:1px solid #111;padding:var(--pad) .5em;min-height:2.4em;overflow-wrap:anywhere;white-space:pre-line}.pg .fb{flex:1 0 26cqw;display:flex;align-items:flex-end;padding:.6em}
 dialog{border:0;padding:0;background:var(--panel);color:var(--ink);border-radius:14px;width:min(620px,calc(100vw - 32px));max-height:90dvh;overflow:auto}
 dialog::backdrop{background:rgb(0 0 0/.5)}
 dialog .b{padding:20px 22px}
@@ -146,6 +146,6 @@ ol{padding-left:1.4em}ol li{margin:8px 0}
 <div id="pv" class="g" hidden></div><div id="who" class="g"><div class="row"><span class="sub lab">假資料樣本，換身分看看：</span><button id="w-t" data-a="who:t">林老師</button><button id="w-t2" data-a="who:t2">陳老師</button><button id="w-a" data-a="who:a">行政</button><button id="w-d" data-a="who:d">主任</button><span class="sp"></span><button id="w-h" data-a="help">怎麼試</button></div></div>
 <div id="hd" class="g"></div>
 <main class="g" id="app"></main>
-<footer class="g"><div id="ft0">測試版 2026.12.29.26　重新整理會回到一開始的樣子，打的內容和選的檔案不會存，也不會傳出去。有問題請截圖給主任。© 2026</div></footer>
+<footer class="g"><div id="ft0">測試版 2026.12.30.1　重新整理會回到一開始的樣子，打的內容和選的檔案不會存，也不會傳出去。有問題請截圖給主任。© 2026</div></footer>
 <div id="prt"></div><dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
-<script type="module" src="app.js?v=2026.12.29.26"></script></body></html>
+<script type="module" src="app.js?v=2026.12.30.1"></script></body></html>
